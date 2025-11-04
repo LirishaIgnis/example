@@ -60,7 +60,7 @@ class _ScannerAppState extends State<ScannerApp> {
                 style: const TextStyle(fontSize: 18),
                 textAlign: TextAlign.center,
               ),
-              const SizedBox(height: 20),
+              const SizedBox(height: 45),
               ElevatedButton(
                 onPressed: _triggerScan,
                 child: const Text('Activar lector'),
